@@ -1,0 +1,12 @@
+{
+    "display_name": "酒馆年度",
+    "loading_order": 12,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "chaiyawen978-dev",
+    "version": "1.0.0",
+    "homePage": "https://github.com/chaiyawen978-dev/st-annual",
+    "auto_update": true
+}
